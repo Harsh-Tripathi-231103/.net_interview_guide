@@ -1,0 +1,14 @@
+D:\harsh\.net_interview_guide\FirstApp\bin\Debug\net10.0\FirstApp.exe
+D:\harsh\.net_interview_guide\FirstApp\bin\Debug\net10.0\FirstApp.deps.json
+D:\harsh\.net_interview_guide\FirstApp\bin\Debug\net10.0\FirstApp.runtimeconfig.json
+D:\harsh\.net_interview_guide\FirstApp\bin\Debug\net10.0\FirstApp.dll
+D:\harsh\.net_interview_guide\FirstApp\bin\Debug\net10.0\FirstApp.pdb
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.AssemblyInfoInputs.cache
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.AssemblyInfo.cs
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.csproj.CoreCompileInputs.cache
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.dll
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\refint\FirstApp.dll
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.pdb
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\FirstApp.genruntimeconfig.cache
+D:\harsh\.net_interview_guide\FirstApp\obj\Debug\net10.0\ref\FirstApp.dll
